@@ -4,9 +4,7 @@ Welcome to the project wiki.
 
 ## Pages
 
-- [[Memory/current_problem|Current Problem]]
-
-
+- [Current Problem](Memory/current_problem)
 
 ## Repository
 
